@@ -1,0 +1,7 @@
+[
+  { "name": "Sara", "grade": 88, "subject": "Web" },
+  { "name": "Omar", "grade": 74, "subject": "Networks" },
+  { "name": "Mona", "grade": 95, "subject": "Security" },
+  { "name": "Youssef", "grade": 52, "subject": "Math" },
+  { "name": "Ali", "grade": 67, "subject": "Web" }
+]

@@ -1,0 +1,118 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #f7f9fa;
+    padding: 20px;
+}
+
+header,
+footer {
+    text-align: center;
+    padding: 15px 0;
+}
+
+main {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e1e4e8;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+form p {
+    margin-bottom: 10px;
+}
+
+label {
+    display: inline-block;
+    width: 80px;
+}
+
+input,
+select {
+    padding: 5px;
+}
+
+button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.filter.active {
+    background-color: #0366d6;
+    color: white;
+}
+
+.sort {
+    width: auto;
+    margin-bottom: 10px;
+}
+
+#list {
+    list-style: none;
+}
+
+#list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid #e1e4e8;
+}
+
+#list li.fail {
+    color: #c0392b;
+}
+
+.delete {
+    background-color: #c0392b;
+    color: white;
+    border: none;
+}
+
+#status {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.error {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+#reload {
+    margin-top: 10px;
+}
+
+#weather-form label {
+    width: auto;
+}
+
+#weather {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}

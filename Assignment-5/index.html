@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gradebook Online - Lecture 09 assignment by Omar Ahmed Gooda">
+    <title>Gradebook Online - Omar Ahmed</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Gradebook Online</h1>
+        <p>Lecture 09 - Async JavaScript &amp; AJAX</p>
+    </header>
+
+    <main>
+        <!-- loading / error messages go here -->
+        <p id="status" role="status"></p>
+
+        <section class="card">
+            <h2>Add a Student</h2>
+            <form id="form">
+                <p>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="grade">Grade:</label>
+                    <input type="number" id="grade" name="grade" min="0" max="100" required>
+                </p>
+                <p>
+                    <label for="subject">Subject:</label>
+                    <!-- options are filled from subjects.json -->
+                    <select id="subject" name="subject" required></select>
+                </p>
+                <button type="submit" id="add">Add Student</button>
+            </form>
+            <p id="post-msg" role="status"></p>
+        </section>
+
+        <section class="card">
+            <h2>Summary</h2>
+            <p>Average grade: <strong id="average">0</strong></p>
+            <p>Passing (60 or more): <strong id="passing">0</strong></p>
+        </section>
+
+        <section class="card">
+            <h2>Students</h2>
+            <!-- filter buttons are built from subjects.json -->
+            <div class="filters" id="filters"></div>
+
+            <label class="sort">
+                <input type="checkbox" id="sort"> Sort by grade (highest first)
+            </label>
+
+            <ul id="list"></ul>
+
+            <!-- Bonus: the same load written with .then() -->
+            <button type="button" id="reload">Reload with .then()</button>
+        </section>
+
+        <!-- Bonus: weather card -->
+        <section class="card">
+            <h2>Weather Card</h2>
+            <form id="weather-form">
+                <label for="city">City:</label>
+                <input type="text" id="city" name="city" value="Cairo" required>
+                <button type="submit" id="weather-btn">Get Weather</button>
+            </form>
+            <p id="weather"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Omar Ahmed Gooda - 250104265</p>
+    </footer>
+
+</body>
+</html>

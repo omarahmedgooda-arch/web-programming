@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mini Gradebook - Lecture 08 assignment by Omar Ahmed Gooda">
+    <title>Mini Gradebook - Omar Ahmed</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- defer: download now, run after the HTML is parsed -->
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Mini Gradebook</h1>
+        <p>Lecture 08 - Functions, Objects &amp; DOM</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Add a Student</h2>
+            <form id="form">
+                <p>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
+                <p>
+                    <label for="grade">Grade:</label>
+                    <input type="number" id="grade" name="grade" min="0" max="100" required>
+                </p>
+                <p>
+                    <label for="subject">Subject:</label>
+                    <select id="subject" name="subject" required>
+                        <option value="Web">Web</option>
+                        <option value="Networks">Networks</option>
+                        <option value="Security">Security</option>
+                        <option value="Math">Math</option>
+                    </select>
+                </p>
+                <button type="submit">Add Student</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Summary</h2>
+            <p>Average grade: <strong id="average">0</strong></p>
+            <p>Passing (60 or more): <strong id="passing">0</strong></p>
+        </section>
+
+        <section class="card">
+            <h2>Students</h2>
+
+            <!-- Bonus: filter by subject -->
+            <div class="filters">
+                <button type="button" class="filter active" data-subject="All">All</button>
+                <button type="button" class="filter" data-subject="Web">Web</button>
+                <button type="button" class="filter" data-subject="Networks">Networks</button>
+                <button type="button" class="filter" data-subject="Security">Security</button>
+                <button type="button" class="filter" data-subject="Math">Math</button>
+            </div>
+
+            <!-- Bonus: sort by grade -->
+            <label class="sort">
+                <input type="checkbox" id="sort"> Sort by grade (highest first)
+            </label>
+
+            <ul id="list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Omar Ahmed Gooda - 250104265</p>
+    </footer>
+
+</body>
+</html>
