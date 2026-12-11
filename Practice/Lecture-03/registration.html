@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Registration form practice - Lecture 03">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h1>Create an Account</h1>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Account</legend>
+            <p>
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username"
+                       minlength="3" maxlength="20" autocomplete="username" required>
+            </p>
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Plan</legend>
+            <!-- same name = only one can be chosen -->
+            <input type="radio" id="free" name="plan" value="free" checked>
+            <label for="free">Free</label>
+            <input type="radio" id="pro" name="plan" value="pro">
+            <label for="pro">Pro</label>
+        </fieldset>
+
+        <p>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel">
+        </p>
+
+        <p>
+            <label for="about">About you:</label><br>
+            <textarea id="about" name="about" rows="4" cols="40" maxlength="200"></textarea>
+        </p>
+
+        <button type="submit">Register</button>
+    </form>
+
+</body>
+</html>

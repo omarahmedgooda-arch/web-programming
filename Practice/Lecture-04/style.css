@@ -1,0 +1,43 @@
+/* change 100% to 125% and everything scales together */
+html {
+    font-size: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+/* 1. Type scale (rem = root font size) */
+h1 { font-size: 3rem; }          /* 48px */
+h2 { font-size: 2.25rem; }       /* 36px */
+p  { font-size: 1.125rem; line-height: 1.6; }  /* 18px */
+.fine-print { font-size: 0.75rem; }            /* 12px */
+
+/* 2. em or rem */
+.btn {
+    font-size: 1.125rem;   /* 18px (rem -> root) */
+    padding: 0.5em 1em;    /* 9px 18px (em -> this element's 18px) */
+}
+
+.badge {
+    font-size: 0.75em;     /* 0.75 x 18 = 13.5px (em -> parent .btn) */
+}
+
+/* 3. Box math */
+form {
+    width: 20rem;          /* 320px */
+    border: 1px solid #555;
+}
+
+.search {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #1a5fb4;
+    /* the fix: padding and border go inside the 100% */
+    box-sizing: border-box;
+}

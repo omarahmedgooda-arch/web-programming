@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CET214 Timetable</title>
+</head>
+<body>
+
+    <table>
+        <caption>CET214 Weekly Schedule</caption>
+        <thead>
+            <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Time</th>
+                <th scope="col">Session</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row" rowspan="2">Sunday</th>
+                <td>10:00</td>
+                <td>Lecture</td>
+            </tr>
+            <tr>
+                <!-- Sunday is already here from the rowspan -->
+                <td>12:00</td>
+                <td>Lab</td>
+            </tr>
+            <tr>
+                <th scope="row">Tuesday</th>
+                <td colspan="2">Office hours</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
